@@ -1,0 +1,31 @@
+[
+  {
+    "title": "step: scaffold repo directory layout",
+    "body": "Create app/, domains/, infrastructure/, shared/, components/, lib/, fixtures/, tests/.\n\nSee: https://github.com/owner/repo/wiki/Implementation-plan",
+    "field_value": "phase-1",
+    "state": "closed"
+  },
+  {
+    "title": "step: install runtime + UI + dev dependencies",
+    "body": "Install Next.js 15, React 18, Clerk, OpenNext adapter, Zod, Sentry SDKs, Tailwind, shadcn deps. Dev tools: TypeScript strict, ESLint + plugins, Prettier, Vitest, Playwright, MSW, Husky, lint-staged, Wrangler.",
+    "field_value": "phase-1",
+    "state": "closed"
+  },
+  {
+    "title": "step: AI-generate Tier A rule files + co-located tests",
+    "body": "For each Tier A rule in catalog: generate rule file + test file with positive/negative/edge fixture. Target 30-40 rules.\n\nSee: https://github.com/owner/repo/wiki/Confidence-tier-model",
+    "field_value": "phase-5",
+    "state": "open"
+  },
+  {
+    "title": "step: launch-day announcement on bookkeeper channels",
+    "body": "Morning prod smoke test on Demo Company. Midday announcement on ICB FB / LinkedIn / Xero Bookkeeper groups. Pin 'we're live' post.",
+    "field_value": "phase-11",
+    "state": "open"
+  },
+  {
+    "title": "step: untagged exploration item",
+    "body": "Sometimes you want it on the board without a phase value set.",
+    "state": "open"
+  }
+]
